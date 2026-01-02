@@ -1,55 +1,72 @@
-# [PROJECT_NAME] Constitution
-<!-- Example: Spec Constitution, TaskFlow Constitution, etc. -->
+<!--
+Sync Impact Report:
+- Version change: [INITIAL] → 1.0.0
+- List of modified principles:
+  - [PRINCIPLE_1_NAME] → I. Agentic Spec-Driven Development (No Manual Coding)
+  - [PRINCIPLE_2_NAME] → II. Clean Separation of Concerns (CLI-First)
+  - [PRINCIPLE_3_NAME] → III. In-Memory Data Strategy (Phase I)
+  - [PRINCIPLE_4_NAME] → IV. Pythonic & Testable Code
+  - [PRINCIPLE_5_NAME] → V. Deterministic Behavior & No Global State
+- Added sections:
+  - Core Quality Standards
+  - Output Expectations
+- Removed sections: none
+- Templates requiring updates (✅ updated / ⚠ pending):
+  - ✅ F:\hackathon2-TODO\.specify\templates\plan-template.md
+  - ✅ F:\hackathon2-TODO\.specify\templates\spec-template.md
+  - ✅ F:\hackathon2-TODO\.specify\templates\tasks-template.md
+- Follow-up TODOs: none
+-->
+
+# Todo Application Hackathon Constitution
 
 ## Core Principles
 
-### [PRINCIPLE_1_NAME]
-<!-- Example: I. Library-First -->
-[PRINCIPLE_1_DESCRIPTION]
-<!-- Example: Every feature starts as a standalone library; Libraries must be self-contained, independently testable, documented; Clear purpose required - no organizational-only libraries -->
+### I. Agentic Spec-Driven Development (No Manual Coding)
+No manual coding is permitted. All code must be generated via Claude Code from approved specifications. All changes must originate from specs, plans, or tasks. Every feature must be traceable to a specification.
 
-### [PRINCIPLE_2_NAME]
-<!-- Example: II. CLI Interface -->
-[PRINCIPLE_2_DESCRIPTION]
-<!-- Example: Every library exposes functionality via CLI; Text in/out protocol: stdin/args → stdout, errors → stderr; Support JSON + human-readable formats -->
+### II. Clean Separation of Concerns (CLI-First)
+The application must maintain a clean separation between its logic and the user interface. It follows a CLI-first design where all functionality is exposed through a robust command-line interface.
 
-### [PRINCIPLE_3_NAME]
-<!-- Example: III. Test-First (NON-NEGOTIABLE) -->
-[PRINCIPLE_3_DESCRIPTION]
-<!-- Example: TDD mandatory: Tests written → User approved → Tests fail → Then implement; Red-Green-Refactor cycle strictly enforced -->
+### III. In-Memory Data Strategy (Phase I)
+For the current phase, the application will use in-memory data storage only. There should be no persistence to disk or external databases unless the constitution is amended for Phase II.
 
-### [PRINCIPLE_4_NAME]
-<!-- Example: IV. Integration Testing -->
-[PRINCIPLE_4_DESCRIPTION]
-<!-- Example: Focus areas requiring integration tests: New library contract tests, Contract changes, Inter-service communication, Shared schemas -->
+### IV. Pythonic & Testable Code
+Code must adhere to Pythonic standards, being readable and highly testable. Functions should be small and have a clear, singular purpose.
 
-### [PRINCIPLE_5_NAME]
-<!-- Example: V. Observability, VI. Versioning & Breaking Changes, VII. Simplicity -->
-[PRINCIPLE_5_DESCRIPTION]
-<!-- Example: Text I/O ensures debuggability; Structured logging required; Or: MAJOR.MINOR.BUILD format; Or: Start simple, YAGNI principles -->
+### V. Deterministic Behavior & No Global State
+The application must exhibit deterministic behavior under given inputs. Global mutable state is strictly prohibited. Data must be passed explicitly through the system.
 
-### [PRINCIPLE_6_NAME]
+## Core Quality Standards
 
+- **Clear Naming**: Use descriptive, intention-revealing names for all variables, functions, and classes.
+- **Explicit Data Models**: Define clear structure for all data entities involved in the application.
+- **Python 3.13+**: Leverage the latest features of Python 3.13.
+- **UV for environment management**: Use UV to manage dependencies and virtual environments.
 
-[PRINCIPLE__DESCRIPTION]
+## Development Workflow
 
-## [SECTION_2_NAME]
-<!-- Example: Additional Constraints, Security Requirements, Performance Standards, etc. -->
+This project follows the Spec-Kit Plus workflow:
+1. **Specification**: Define feature requirements in `/specs/<feature>/spec.md`.
+2. **Plan**: Design the architecture in `/specs/<feature>/plan.md`.
+3. **Tasks**: Break down the implementation into testable tasks in `/specs/<feature>/tasks.md`.
+4. **Implementation**: Execute the tasks using agentic tools.
 
-[SECTION_2_CONTENT]
-<!-- Example: Technology stack requirements, compliance standards, deployment policies, etc. -->
+## Output Expectations
 
-## [SECTION_3_NAME]
-<!-- Example: Development Workflow, Review Process, Quality Gates, etc. -->
-
-[SECTION_3_CONTENT]
-<!-- Example: Code review requirements, testing gates, deployment approval process, etc. -->
+The goal is to build a console-based todo application with five core features:
+- **Add**: Create a new todo item.
+- **Delete**: Remove an existing todo item.
+- **Update**: Modify a todo item's description or status.
+- **View**: List all todo items.
+- **Mark Complete**: Mark a specific todo item as finished.
 
 ## Governance
-<!-- Example: Constitution supersedes all other practices; Amendments require documentation, approval, migration plan -->
 
-[GOVERNANCE_RULES]
-<!-- Example: All PRs/reviews must verify compliance; Complexity must be justified; Use [GUIDANCE_FILE] for runtime development guidance -->
+This constitution is the authoritative guide for all development within this repository. Claude Code must strictly follow its principles and standards.
 
-**Version**: [CONSTITUTION_VERSION] | **Ratified**: [RATIFICATION_DATE] | **Last Amended**: [LAST_AMENDED_DATE]
-<!-- Example: Version: 2.1.1 | Ratified: 2025-06-13 | Last Amended: 2025-07-16 -->
+- **Amendment Procedure**: Any changes to these rules require a manual amendment of this file.
+- **Versioning Policy**: This document uses semantic versioning.
+- **Compliance Review**: All generated artifacts and code must be reviewed against these pillars.
+
+**Version**: 1.0.0 | **Ratified**: 2025-12-31 | **Last Amended**: 2025-12-31

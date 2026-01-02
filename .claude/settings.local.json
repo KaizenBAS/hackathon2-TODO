@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(dir:*)",
+      "Bash(mkdir -p src/models src/services src/cli tests/unit tests/integration)",
+      "Bash(pytest:*)",
+      "Bash(PYTHONPATH=. pytest:*)",
+      "Bash(python:*)"
+    ]
+  }
+}
